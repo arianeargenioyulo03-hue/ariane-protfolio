@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Ariane Yulo — CS Portfolio</title>
+  
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  
+  <!-- EmailJS SDK -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="blob blob1"></div>
+<div class="blob blob2"></div>
+<div class="blob blob3"></div>
+
+<nav>
+  <div class="logo-area">
+    <div class="logo-icon">AY</div>
+    <span class="logo-text">ARIANE</span>
+  </div>
+  <a href="#home" class="active">Home</a>
+  <a href="#about">About</a>
+  <a href="#projects">Projects</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="wrap">
+
+  <section id="home">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-eyebrow"><span></span> Open to OJT Opportunities</div>
+        <h1 class="hero-name">Ariane<br>Yulo</h1>
+        <p class="hero-role">Full-stack Developer</p>
+        <p class="hero-desc">Computer Science student passionate about building secure, elegant software. Motivated, hardworking, and eager to learn while making a real contribution to a team and product.</p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-solid"><i class="fas fa-paper-plane"></i> Contact Me</a>
+          <a href="#projects" class="btn btn-ghost"><i class="fas fa-code"></i> View Projects</a>
+        </div>
+      </div>
+      <div class="hero-avatar">
+        <img class="profile-img" src="image4.jpg" alt="Ariane Yulo profile" 
+             onerror="this.onerror=null; this.src='https://placehold.co/400x400/2d2d3f/a78bfa?text=AY';">
+        <div class="avatar-fallback-text">AY</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <p class="section-label">// 01</p>
+    <h2 class="section-title">About me</h2>
+    <div class="bento reveal">
+      <div class="bento-card tall">
+        <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
+        <div class="card-title">Education</div>
+        <div class="edu-item"><div class="edu-school">Christ the King College of Calbayog City Inc.</div><div class="edu-degree">B.S. Computer Science</div><div class="edu-meta"><span class="year-badge">2023 – 2027</span></div></div>
+        <div class="edu-item"><div class="edu-school">Christ the King College of Calbayog City Inc.</div><div class="edu-degree">Senior High School · ABM Strand</div><div class="edu-meta"><span class="year-badge">2022 – 2023</span></div></div>
+        <div class="edu-item"><div class="edu-school">St. Michael High School Inc.</div><div class="edu-degree">Junior High School</div><div class="edu-meta"><span class="year-badge">2019 – 2020</span></div></div>
+        <div style="margin-top:1.5rem; border-top:1px solid var(--border); padding-top:1.2rem;"><div class="card-title" style="font-size:0.85rem;">Interests</div><div class="tag-list"><span class="tag">Web Development</span><span class="tag blue">UI/UX Design</span><span class="tag">Full-stack</span><span class="tag green">Database Management</span></div></div>
+      </div>
+      <div class="bento-card span2" style="background: linear-gradient(135deg, rgba(99,102,241,0.12), rgba(167,139,250,0.08));">
+        <div class="card-icon" style="background:rgba(52,211,153,0.12); color:var(--green);"><i class="fas fa-circle"></i></div>
+        <div class="card-title">Status</div>
+        <div class="card-body">I am a dedicated Computer Science student with a passion for technology and problem-solving. I enjoy developing web applications, learning new programming languages, and creating innovative solutions to real-world challenges. Through academic projects and hands-on experience, I have gained skills in software development, database management, and user interface design. I am eager to continue expanding my knowledge and contribute to meaningful technology projects.</div>
+        <div class="card-body">Actively seeking OJT / internship opportunities for 2026 — full-time availability during summer & flexible for remote/hybrid.</div>
+        <div class="tag-list"><span class="tag green">Available Now</span><span class="tag blue">Remote/Hybrid</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <p class="section-label">// 02</p>
+    <h2 class="section-title">Featured Projects</h2>
+    <div class="projects-grid reveal">
+      <div class="proj-card"><div class="proj-img"><img src="image3.png" alt="WeatherFlow" onerror="this.src='https://placehold.co/600x400/1e1e2a/818cf8?text=WeatherFlow'"><div class="proj-img-overlay"></div><div class="proj-num">01</div></div><div class="proj-body"><div class="proj-title">WeatherFlow</div><div class="proj-desc">Modern weather app with glassmorphism UI and 5-day forecasts using OpenWeather API.</div><div class="proj-tags"><span class="proj-tag">HTML</span><span class="proj-tag">CSS</span><span class="proj-tag">API</span></div><div class="challenge-strip"><strong>Challenge:</strong> Accurate real-time data · <strong>Solution:</strong> API integration & caching.</div></div></div>
+      <div class="proj-card"><div class="proj-img"><img src="image2.png" alt="E-Commerce" onerror="this.src='https://placehold.co/600x400/1e1e2a/818cf8?text=E-Commerce'"><div class="proj-img-overlay"></div><div class="proj-num">02</div></div><div class="proj-body"><div class="proj-title">E-Commerce Website</div><div class="proj-desc">Responsive shopping platform with cart, product search, and Flask backend.</div><div class="proj-tags"><span class="proj-tag">Flask</span><span class="proj-tag">Python</span><span class="proj-tag">SQLite</span></div><div class="challenge-strip"><strong>Challenge:</strong> Product discovery · <strong>Solution:</strong> Faceted search + session management.</div></div></div>
+      <div class="proj-card"><div class="proj-img"><img src="image1.png" alt="Budget Tracker" onerror="this.src='https://placehold.co/600x400/1e1e2a/818cf8?text=Budget+Tracker'"><div class="proj-img-overlay"></div><div class="proj-num">03</div></div><div class="proj-body"><div class="proj-title">Personal Budget Tracker</div><div class="proj-desc">Expense & income manager with visual insights and category breakdowns.</div><div class="proj-tags"><span class="proj-tag">Python</span><span class="proj-tag">Flask</span><span class="proj-tag">SQLAlchemy</span></div><div class="challenge-strip"><strong>Challenge:</strong> Daily tracking friction · <strong>Solution:</strong> Quick-add UI + smart suggestions.</div></div></div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <p class="section-label">// 03</p>
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skills-section reveal">
+      <div class="skill-group"><div class="skill-group-title">Languages & Frameworks</div><div class="skill-chips"><span class="skill-chip">Python</span><span class="skill-chip">JavaScript</span><span class="skill-chip">HTML/CSS</span><span class="skill-chip">Flask</span></div></div>
+      <div class="skill-group"><div class="skill-group-title">Data & Databases</div><div class="skill-chips"><span class="skill-chip">MySQL</span><span class="skill-chip">SQLite</span><span class="skill-chip">SQLAlchemy</span></div></div>
+      <div class="skill-group"><div class="skill-group-title">Tools & Design</div><div class="skill-chips"><span class="skill-chip">UI/UX Design</span><span class="skill-chip">MS Office Suite</span></div></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <p class="section-label">// 04</p>
+    <h2 class="section-title">Let's connect</h2>
+    <div class="contact-grid reveal">
+      <div class="contact-info">
+        <div class="contact-heading">Open to opportunities</div>
+        <p class="contact-sub">Looking for internships and collaborations.</p>
+        <div class="contact-detail"><i class="fas fa-map-pin"></i> Calbayog City, Samar</div>
+        <div class="contact-detail"><i class="fas fa-envelope"></i> arianeargenioyulo03@gmail.com</div>
+        <div class="contact-detail"><i class="fas fa-calendar-check"></i> Available for coffee chats</div>
+      </div>
+      <div class="contact-form-card">
+        <div class="form-field"><label>Full name</label><input type="text" id="cName" placeholder="Jane Doe"></div>
+        <div class="form-field"><label>Email</label><input type="email" id="cEmail" placeholder="you@example.com"></div>
+        <div class="form-field"><label>Message</label><textarea id="cMsg" rows="4" placeholder="What's on your mind?"></textarea></div>
+        <button class="btn btn-solid" id="sendBtn" style="width:100%;justify-content:center;"><i class="fas fa-paper-plane"></i> Send message</button>
+        <div id="feedback"></div>
+        <p style="font-size:0.7rem; color:#4b5563; text-align:center; margin-top:1rem;"><i class="fas fa-lock"></i> Your message will be sent directly to Ariane's email</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <p>© 2026 Ariane Yulo — designed with care in Calbayog City | <i class="fas fa-code"></i> AY</p>
+</footer>
+
+<!-- External JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
